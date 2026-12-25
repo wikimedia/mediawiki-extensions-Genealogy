@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"genealogy": "نسب نامہ",
+	"genealogy-desc": "نسبی ریکارڈاں وچکار سوکھے لنک کیتے ہک پارسر فنکشن شامل کریندے",
+	"genealogy-born": "(پیدائش&nbsp;$1)",
+	"genealogy-died": "(وفات&nbsp;$1)",
+	"genealogy-ancestor": "وڈکا",
+	"genealogy-ancestors": "وڈکے",
+	"genealogy-descendant": "نسل",
+	"genealogy-descendants": "نسلاں",
+	"genealogy-person-preload": "سانچہ:Person/preload",
+	"genealogy-person-list-item": "سانچہ:Person/list-item",
+	"genealogy-parser-function-not-found": "نسبی پارسر فنکشن ونکی سݨڄاݨی کائنی ڳئی: $1",
+	"genealogy-existing-partners": "ایں بندے دے پہلاں ای اے {{PLURAL:$1|سانجھی}} ہن:",
+	"genealogy-invalid-parent-title": "نقص: والدین صفحے دا عنوان درست کائنی: '$1'",
+	"genealogy-invalid-partner-title": "نقص: سانجھی صفحے دا عنوان درست کائنی: '$1'",
+	"genealogy-invalid-tree-format": "'$1' درخت شکل ورتی کائنی ونڄ سڳدی۔"
+}
